@@ -21,8 +21,18 @@ business, search the parts it sells, and check live stock and price. No sign-in 
 | `list_services_and_pricing` | services and where prices, shipping and returns are stated |
 | `search_parts` | up to 10 store items for a part number, cross-reference, model name or words, with price, stock and page link |
 | `check_real_time_availability` | stock, price, shipping and lead time for one part number, SKU or model name (e.g. `AD-9`) |
+| `find_parts_for_machine` | parts whose listing names a make and model (e.g. Bobcat S175), with an optional kind of part |
+| `get_part_details` | the full product page: price, stock, shipping price, returns, specifications, machines it is listed for, numbers it replaces, photos |
 
-Every tool is read only. None returns costs, suppliers or anyone's personal data.
+Every tool is read only. None returns costs, suppliers or anyone's personal data. Fitment is what the listing states: confirm it by the old
+part's number, VIN or serial number.
+
+## Add it to an assistant
+
+- **Claude:** Settings, Connectors, Add custom connector, `https://searchforpart.com/mcp`
+- **ChatGPT (developer mode), Cursor, VS Code:** add a remote MCP server with the same address, no authentication
+
+Free reference tables: [parts cross-reference by make](https://searchforpart.com/heavy-duty-parts-statistics), with sources.
 
 ## Try it with curl
 
