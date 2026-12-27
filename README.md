@@ -1,4 +1,6 @@
 # SearchForPart MCP server: examples
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-searchforpart-searchforpart-mcp-1d2436b2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-searchforpart-searchforpart-mcp-1d2436b2)
+
 
 [SearchForPart](https://searchforpart.com) sells heavy-duty truck, trailer, reefer, farm tractor and construction
 equipment parts. Its **read-only MCP server** lets AI assistants, fleet software and dispatch tools look up the
