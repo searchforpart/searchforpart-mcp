@@ -1,29 +1,46 @@
 {
   "@context": "https://schema.org",
   "@type": "Product",
-  "name": "AD-9 Air Dryer Assembly 12V 24V - 065225",
-  "mpn": "065225",
-  "sku": "SFP-DS-D3EC344B",
-  "url": "https://searchforpart.com/parts/searchforpart-aftermarket/065225",
+  "name": "Example part (format example, not a real product)",
   "offers": [
+    {
+      "@type": "Offer",
+      "category": "oem-dealer",
+      "itemCondition": "https://schema.org/NewCondition",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "priceCurrency": "USD",
+        "unitCode": "C62",
+        "validFrom": "YYYY-MM-DD (the date the price was checked)",
+        "price": null
+      },
+      "description": "price is the exact number listed for the equipment maker's own part, each; left empty when there is no listed price"
+    },
+    {
+      "@type": "Offer",
+      "category": "us-aftermarket",
+      "itemCondition": "https://schema.org/NewCondition",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "priceCurrency": "USD",
+        "unitCode": "C62",
+        "validFrom": "YYYY-MM-DD (the date the price was checked)",
+        "price": null
+      },
+      "description": "price is the exact number listed for a new aftermarket part shipped from a US warehouse, each; left empty when there is no listed price"
+    },
     {
       "@type": "Offer",
       "category": "shipped-import",
       "itemCondition": "https://schema.org/NewCondition",
-      "availability": "https://schema.org/InStock",
-      "url": "https://searchforpart.com/parts/searchforpart-aftermarket/065225",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "551.99",
         "priceCurrency": "USD",
         "unitCode": "C62",
-        "validFrom": "2026-12-29"
+        "validFrom": "YYYY-MM-DD (the date the price was checked)",
+        "price": null
       },
-      "deliveryLeadTime": {
-        "@type": "QuantitativeValue",
-        "maxValue": 12,
-        "unitText": "business days"
-      }
+      "description": "price is the exact number listed for a new aftermarket part shipped from abroad, each; left empty when there is no listed price"
     }
   ]
 }
