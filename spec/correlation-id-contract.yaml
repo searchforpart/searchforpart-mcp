@@ -1,0 +1,15 @@
+# Optional tracing header for tools that call https://searchforpart.com/mcp
+header: X-Correlation-ID
+direction: request, echoed on the response
+required: false
+format:
+  pattern: "^[A-Za-z0-9._-]{1,64}$"
+  example: dispatch-2026-000123
+behavior:
+  valid: The response carries the same header value, and the value is kept in the server's audit log.
+  missing: The call works as usual. No header is returned.
+  invalid: The call works as usual. The value is ignored and no header is returned.
+use:
+  - Send one id for all calls that belong to the same job, so both sides can find them later.
+  - Use a random or internal job id. Never put a name, phone number, plate or VIN in it.
+support: admin@searchforpart.com

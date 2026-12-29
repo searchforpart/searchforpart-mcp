@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "AD-9 Air Dryer Assembly 12V 24V - 065225",
+  "mpn": "065225",
+  "sku": "SFP-DS-D3EC344B",
+  "url": "https://searchforpart.com/parts/searchforpart-aftermarket/065225",
+  "offers": [
+    {
+      "@type": "Offer",
+      "category": "shipped-import",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://searchforpart.com/parts/searchforpart-aftermarket/065225",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "551.99",
+        "priceCurrency": "USD",
+        "unitCode": "C62",
+        "validFrom": "2026-12-29"
+      },
+      "deliveryLeadTime": {
+        "@type": "QuantitativeValue",
+        "maxValue": 12,
+        "unitText": "business days"
+      }
+    }
+  ]
+}

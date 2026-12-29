@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SearchForPart MCP part results",
+  "description": "Fields in structuredContent of the four part tools, written from live responses on 2026-12-29. New fields may be added, so ignore the ones you do not know.",
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": [
+        "name",
+        "part_number",
+        "make",
+        "sku",
+        "condition",
+        "price",
+        "currency",
+        "stock",
+        "url"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "part_number": {
+          "type": "string",
+          "description": "Number the item is sold under"
+        },
+        "make": {
+          "type": "string"
+        },
+        "sku": {
+          "type": "string",
+          "description": "SearchForPart SKU"
+        },
+        "category": {
+          "type": "string"
+        },
+        "condition": {
+          "type": "string",
+          "description": "For example New"
+        },
+        "price": {
+          "type": "string",
+          "pattern": "^\\d+(\\.\\d{2})?$",
+          "description": "US dollars, as text"
+        },
+        "currency": {
+          "const": "USD"
+        },
+        "stock": {
+          "type": "string",
+          "description": "Stock status in words. A unit count is not returned."
+        },
+        "shipping_price": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "US dollars, as text"
+        },
+        "shipping_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ships_from": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lead_time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Delivery time in words, for example 3-7 business days"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Send the buyer here"
+        },
+        "returns": {
+          "type": "string",
+          "description": "get_part_details only"
+        },
+        "specifications": {
+          "type": "object",
+          "description": "get_part_details only"
+        },
+        "listed_for": {
+          "type": [
+            "string",
+            "array"
+          ],
+          "description": "Machines the listing names. Text in find_parts_for_machine, a list in get_part_details."
+        },
+        "replaces_numbers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Cross-reference numbers on the listing. get_part_details only"
+        },
+        "photos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "description": "get_part_details only"
+        }
+      }
+    }
+  },
+  "type": "object",
+  "anyOf": [
+    {
+      "required": [
+        "items"
+      ]
+    },
+    {
+      "required": [
+        "item"
+      ]
+    },
+    {
+      "required": [
+        "next_step"
+      ]
+    }
+  ],
+  "properties": {
+    "part_number": {
+      "type": "string"
+    },
+    "sold_here": {
+      "type": "boolean",
+      "description": "false: the store does not sell this number"
+    },
+    "matched_by": {
+      "type": "string",
+      "description": "How the number was matched, when it was not a direct match"
+    },
+    "make": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "part_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "matches": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "items": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    },
+    "item": {
+      "$ref": "#/$defs/item"
+    },
+    "fit_note": {
+      "type": "string"
+    },
+    "next_step": {
+      "type": "string",
+      "description": "What to do when nothing was found"
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "UTC time the price and stock were read"
+    }
+  }
+}
